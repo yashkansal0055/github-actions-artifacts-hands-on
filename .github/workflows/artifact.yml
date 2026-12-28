@@ -18,3 +18,15 @@ jobs:
       with:
         name: hello-artifact
         path: hello.txt
+
+  download:
+    needs: build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download test file
+        uses: actions/download-artifactv@8
+        with:
+          name: hello-artifacts
+          path: ./artifacts
+        run : cat ./artifacts/hello.txt
