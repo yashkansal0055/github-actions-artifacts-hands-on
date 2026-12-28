@@ -29,4 +29,6 @@ jobs:
         with:
           name: hello-artifacts
           path: ./artifacts
+
+      - name: print artifacts     
         run: cat ./artifacts/hello.txt
