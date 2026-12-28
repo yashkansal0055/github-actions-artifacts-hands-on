@@ -25,7 +25,7 @@ jobs:
 
     steps:
       - name: Download test file
-        uses: actions/download-artifactv@8
+        uses: actions/download-artifact@v8
         with:
           name: hello-artifacts
           path: ./artifacts
