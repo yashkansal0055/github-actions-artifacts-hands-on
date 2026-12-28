@@ -27,7 +27,7 @@ jobs:
       - name: Download test file
         uses: actions/download-artifact@v8
         with:
-          name: hello-artifacts
+          name: hello-artifact
           path: ./artifacts
 
       - name: print artifacts     
